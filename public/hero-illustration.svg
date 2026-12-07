@@ -1,0 +1,43 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#dbeafe"></stop>
+      <stop offset="1" stop-color="#eef2ff"></stop>
+    </linearGradient>
+    <linearGradient id="book" x2="1" y2="1">
+      <stop stop-color="#ffffff"></stop>
+      <stop offset="1" stop-color="#bfdbfe"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="32" fill="url(#bg)"></rect>
+  <circle cx="660" cy="90" r="65" fill="#bfdbfe" opacity=".5"></circle>
+  <path d="M0 330 Q200 290 400 330 T800 315 V420 H0Z" fill="#c7d2fe" opacity=".6"></path>
+  <!-- Desk -->
+  <rect x="70" y="300" width="660" height="22" rx="10" fill="#b77952"></rect>
+  <path d="M110 322h15v65h-15zm560 0h15v65h-15z" fill="#956044"></path>
+  <!-- Open notebook -->
+  <path d="M180 190 Q290 155 395 205 L395 305 Q285 260 180 290Z" fill="url(#book)" stroke="#93c5fd" stroke-width="3"></path>
+  <path d="M395 205 Q505 155 610 190 L610 290 Q500 260 395 305Z" fill="#fff" stroke="#93c5fd" stroke-width="3"></path>
+  <path d="M395 205v100" stroke="#93c5fd" stroke-width="3"></path>
+  <g stroke="#bfdbfe" stroke-width="3" stroke-linecap="round">
+    <path d="M215 220l135-15M215 245l135-15M215 270l120-13"></path>
+    <path d="M435 215l130-15M435 240l130-15M435 265l115-13"></path>
+  </g>
+  <!-- Pen -->
+  <g transform="rotate(-28 510 165)">
+    <rect x="500" y="95" width="13" height="115" rx="6" fill="#2563eb"></rect>
+    <path d="M500 95l6-20 7 20" fill="#1d4ed8"></path>
+    <rect x="500" y="115" width="13" height="8" fill="#93c5fd"></rect>
+  </g>
+  <!-- Coffee cup -->
+  <rect x="90" y="245" width="65" height="58" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"></rect>
+  <path d="M155 255h15a17 17 0 0 1 0 34h-15" fill="none" stroke="#94a3b8" stroke-width="6"></path>
+  <ellipse cx="122" cy="245" rx="32" ry="8" fill="#7c4a2d"></ellipse>
+  <path d="M115 225q-12-18 0-28m16 28q-12-18 0-28" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"></path>
+  <!-- Plant -->
+  <path d="M700 300V190" stroke="#15803d" stroke-width="6"></path>
+  <path d="M700 245q-65-5-55-65 55 5 55 65M700 225q65-5 55-65-55 5-55 65" fill="#4ade80" stroke="#16a34a" stroke-width="3"></path>
+  <path d="M680 300h40l-6 25h-28z" fill="#f59e0b"></path>
+  <text x="400" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#1e40af">Ideas worth sharing</text>
+</svg>

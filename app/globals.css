@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: #172033; }
+button, input { font: inherit; }
+::selection { background: #bfdbfe; color: #172554; }
+
+@layer components {
+  .page-container { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+  .section-kicker { @apply text-xs font-bold uppercase tracking-[0.2em] text-blue-600; }
+  .nav-link { @apply text-sm font-semibold text-slate-600 transition hover:text-blue-700; }
+}
